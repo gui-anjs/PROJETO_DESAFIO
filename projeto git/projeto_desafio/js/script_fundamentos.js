@@ -102,3 +102,37 @@ if(idade < 18){
 }else if (idade<70){
     console.log(`COM ${idade}, O TEMPO PARA RENOVAÇÃO É DE 3 ANOS`)
 }
+
+// TABELA VERDADE
+/* 
+    CONJUNÇÃO -> && E 
+    VV V
+    VF F
+    FV F
+    FF F
+
+    DISJUNÇÃO -> || OU 
+    VV V
+    VF F
+    FV F
+    FF F
+*/
+
+/**
+ * AUTORIZAÇÃO DE ACESSO PARA UM AMBIENTE SEJA DO SEGUINTE MODO:
+ * TER IDADE MAIOR OU IGUAL 18 ANOS E POSSUIR MAIOR OU IGUAL A R$ 1000
+ */
+
+let valor = 150 
+
+if ((idade >= 18) && (valor >= 1000)){
+    console.log("AUTORIZANDO O ACESSO")
+}else{
+    console.log("ACESSO NEGADO")
+}
+
+if ((idade >= 18) || (valor >= 1000)){
+    console.log("AUTORIZANDO O ACESSO")
+}else{
+    console.log("ACESSO NEGADO")
+}
